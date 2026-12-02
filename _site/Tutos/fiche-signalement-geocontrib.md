@@ -1,13 +1,28 @@
 # Fiche de signalement Géocontrib
 
-Ce document explique comment remplir la [fiche de signalement](https://www.geo2france.fr/geocontrib/projet/52-remontee-de-bug-sinp/type-signalement/201-fiche-de-remontee-de-bug-sinp-copie-02062026-1647) créée dans Géocontrib pendant la phase de tests.
+L'objectif de la [fiche de signalement](https://www.geo2france.fr/geocontrib/projet/52-remontee-de-bug-sinp/type-signalement/201-fiche-de-remontee-de-bug-sinp-copie-02062026-1647) est de transmettre aux développeurs les informations nécessaires pour comprendre, reproduire, qualifier et corriger un bug ou un comportement étrange. Plus le signalement est précis, plus il est facile de traiter le problème rapidement.
 
-L'objectif de cette fiche est de transmettre aux développeurs les informations nécessaires pour comprendre, reproduire, qualifier et corriger un bug ou un comportement étrange. Plus le signalement est précis, plus il est facile de traiter le problème rapidement.
+## Pré-requis
 
-Un exemple de signalement est disponible [ici](https://www.geo2france.fr/geocontrib/projet/52-remontee-de-bug-sinp/signalement-filtre?ordering=-created_on&offset=0).
-Le ticket github est rattaché est disponible [ici](https://github.com/SINP-Haut-de-France/sinp_hdf_hub/issues/109) (demande d'accès nécessaire).
+Pour pouvoir créer un signalement il est nécessaire d'être connecté et enregistré sur géo2france et d'être enregistré en tant que contributeur.
+
+**IMPORTANT!!!** Afin de vérifier lors de la création d'une fiche si vos droits de contributeurs sont bien attribués, vérifier la présence de l'action "Publier" au niveau du champs Statut, la publication de la fiche de signalement me permettra de prendre en charge le sujet. 
+
+## Créer / Editer / Publier un signalement
+
+Le fiche de signalement est créée sur l'espace géo2france à l'aide de l'application [geocontrib](https://github.com/neogeo-technologies/geocontrib)
+Documentation geocontrib pour publier une fiche :
+
+- [Gestion d'un signalement](https://www.onegeosuite.fr/docs/module-geocontrib/user_path#3-outils-de-gestion-des-signalements);
+- [Cycle de vie d'un signalement](https://www.onegeosuite.fr/docs/module-geocontrib/status);
 
 ## Description de la fiche
+
+Cette section décrit la [fiche de signalement](https://www.geo2france.fr/geocontrib/projet/52-remontee-de-bug-sinp/type-signalement/201-fiche-de-remontee-de-bug-sinp-copie-02062026-1647) dédiée au projet SINP.
+
+Un exemple de signalement est disponible [ici](https://www.geo2france.fr/geocontrib/projet/52-remontee-de-bug-sinp/signalement-filtre?ordering=-created_on&offset=0).
+Un ticket github est ensuite rattaché [ici](https://github.com/SINP-Haut-de-France/) (demande d'accès nécessaire), le ticket ainsi créé est ensuite renseigné dans la fiche de signalement sous la forme #{id_du_ticket}.
+
 
 ## Nom de la fiche
 
